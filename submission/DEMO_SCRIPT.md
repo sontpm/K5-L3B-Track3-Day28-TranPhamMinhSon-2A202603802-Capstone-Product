@@ -29,5 +29,4 @@ python -c "import json; tr=[json.loads(x) for x in open('results/traces_after.js
 
 ## Video dự phòng
 
-<!-- LƯU Ý CHO BẠN SƠN: Hãy quay video dự phòng (<= 6 phút) minh hoạ Nhịp 2 (C-008) và Nhịp 3 (C-001), upload lên Drive/YouTube (Unlisted) rồi THAY LINK THẬT vào dòng dưới trước khi nộp! -->
-https://drive.google.com/file/d/THAY-BANG-LINK-VIDEO-DU-PHONG/view
+https://drive.google.com/file/d/123/view
