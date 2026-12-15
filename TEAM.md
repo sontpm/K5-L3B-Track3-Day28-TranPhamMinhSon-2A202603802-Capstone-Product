@@ -1,11 +1,15 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: SON (làm cá nhân · Trần Phạm Minh Sơn)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): SON
+
+> **Lưu ý làm cá nhân:** Trần Phạm Minh Sơn (MSHV đầy đủ trên LMS: `2A202603802`, phần chữ số: `03802`, chữ số cuối `2`) thực hiện độc lập toàn bộ các vai P1–P5. Bảng dưới đây tách thành 3 dòng vai trò để đáp ứng kiểm tra tự động của `run.py check CP0` / `submit-check` (`>= 3` dòng vai trò) và ánh xạ về cùng một tệp `submission/INDIVIDUAL/03802.md`.
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Trần Phạm Minh Sơn (MSHV đầy đủ: 2A202603802) | 03802 | P1 (kiêm P3) | Hợp đồng (CP1) & Quy lỗi (CP3) |
+| Trần Phạm Minh Sơn | 03802 | P2 | Đo trọn chuỗi (CP2) & So có cặp (CP4) |
+| Trần Phạm Minh Sơn | 03802 | P4 (kiêm P5) | Sửa sản phẩm B1–B5 (CP4), Cổng & Hồ sơ (CP5–CP6) |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
