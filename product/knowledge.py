@@ -4,11 +4,13 @@ from __future__ import annotations
 
 def lookup(policies: list[dict], day: str | None) -> dict:
     """Trả điều khoản theo hợp đồng tri_thuc (docs/CONTRACTS.md)."""
-    if not day:
+    if not day or not isinstance(day, str):
         return {"policy_id": None, "abstain": True, "reason": "thiếu ngày giao"}
     for p in policies:
-        if p["source"] != "policy_db":
+        if p.get("source") != "policy_db":
             continue
-        if p["valid_from"] <= day:
+        vf = p.get("valid_from")
+        vt = p.get("valid_to")
+        if vf <= day and (vt is None or day <= vt):
             return {**p, "abstain": False}
     return {"policy_id": None, "abstain": True, "reason": "không có điều khoản hiệu lực"}
